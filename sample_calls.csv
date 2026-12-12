@@ -1,0 +1,121 @@
+call_id,call_datetime,shift,category,priority,department,status,assigned_staff,resolution_minutes
+C001,2026-10-02 02:01,Night,Admission Enquiry,Routine,Admissions,Resolved,Staff-02,31
+C002,2026-10-02 01:37,Night,Department Information,Routine,Emergency,Resolved,Staff-04,3
+C003,2026-10-02 01:45,Night,Admission Enquiry,High,Admissions,Pending,Staff-08,
+C004,2026-10-02 01:51,Night,Test Report Enquiry,Routine,General,Pending,Staff-06,
+C005,2026-10-01 23:13,Night,Other,High,General,Resolved,Staff-07,30
+C006,2026-10-02 00:16,Night,Test Report Enquiry,High,Diagnostics,Resolved,Staff-07,12
+C007,2026-10-02 03:39,Night,Other,High,General,In Progress,Staff-02,
+C008,2026-10-01 22:14,Night,Test Report Enquiry,Routine,Diagnostics,Resolved,Staff-07,23
+C009,2026-10-03 04:10,Night,Medicine Enquiry,Routine,Pharmacy,Pending,Staff-03,
+C010,2026-10-03 01:15,Night,Ambulance Request,High,Emergency,In Progress,Staff-06,
+C011,2026-10-03 04:49,Night,Ambulance Request,Urgent,General,In Progress,Staff-05,
+C012,2026-10-02 22:58,Night,Other,High,Diagnostics,Resolved,Staff-08,32
+C013,2026-10-03 02:09,Night,Medicine Enquiry,Routine,General,Pending,Staff-07,
+C014,2026-10-03 00:08,Night,Department Information,Routine,General,Resolved,Staff-03,28
+C015,2026-10-03 02:38,Night,Ambulance Request,High,General,Resolved,Staff-01,6
+C016,2026-10-03 02:34,Night,Test Report Enquiry,High,Diagnostics,Resolved,Staff-05,17
+C017,2026-10-03 22:46,Night,Test Report Enquiry,Routine,Diagnostics,Pending,Staff-02,
+C018,2026-10-04 04:19,Night,Test Report Enquiry,High,Diagnostics,Pending,Staff-03,
+C019,2026-10-04 00:10,Night,Department Information,High,Diagnostics,Resolved,Staff-08,32
+C020,2026-10-04 00:53,Night,Test Report Enquiry,Routine,Diagnostics,Resolved,Staff-02,18
+C021,2026-10-04 03:48,Night,Department Information,Routine,Admissions,Resolved,Staff-03,30
+C022,2026-10-04 02:13,Night,Other,Routine,Admissions,In Progress,Staff-07,
+C023,2026-10-04 05:41,Night,Medicine Enquiry,High,Pharmacy,In Progress,Staff-04,
+C024,2026-10-03 23:21,Night,Ambulance Request,Urgent,Emergency,Escalated,Staff-02,
+C025,2026-10-05 02:03,Night,Medicine Enquiry,Routine,Pharmacy,Pending,Staff-04,
+C026,2026-10-04 23:31,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-08,
+C027,2026-10-05 03:12,Night,Ambulance Request,High,General,In Progress,Staff-07,
+C028,2026-10-05 01:46,Night,Ambulance Request,Urgent,General,Escalated,Staff-06,
+C029,2026-10-05 03:06,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-07,
+C030,2026-10-04 23:29,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-01,
+C031,2026-10-05 02:34,Night,Test Report Enquiry,Routine,Diagnostics,Resolved,Staff-07,9
+C032,2026-10-05 04:57,Night,Ambulance Request,High,General,Escalated,Staff-05,
+C033,2026-10-06 05:50,Night,Department Information,Routine,Admissions,Pending,Staff-03,
+C034,2026-10-05 23:13,Night,Other,Routine,Admissions,In Progress,Staff-01,
+C035,2026-10-05 22:30,Night,Department Information,High,General,Resolved,Staff-02,5
+C036,2026-10-06 01:43,Night,Test Report Enquiry,Routine,Diagnostics,Resolved,Staff-01,16
+C037,2026-10-06 02:36,Night,Department Information,Routine,Diagnostics,Resolved,Staff-04,7
+C038,2026-10-06 02:19,Night,Department Information,Routine,Admissions,Resolved,Staff-02,9
+C039,2026-10-06 01:08,Night,Other,Routine,Admissions,Resolved,Staff-05,29
+C040,2026-10-06 01:19,Night,Admission Enquiry,High,Admissions,In Progress,Staff-05,
+C041,2026-10-07 05:06,Night,Other,Routine,General,Pending,Staff-02,
+C042,2026-10-07 03:09,Night,Medicine Enquiry,High,General,Resolved,Staff-04,30
+C043,2026-10-06 23:31,Night,Medicine Enquiry,Routine,General,Resolved,Staff-05,13
+C044,2026-10-07 03:40,Night,Other,Routine,Admissions,In Progress,Staff-07,
+C045,2026-10-07 01:07,Night,Ambulance Request,Urgent,General,Escalated,Staff-03,
+C046,2026-10-07 00:02,Night,Medicine Enquiry,Routine,Pharmacy,Pending,Staff-04,
+C047,2026-10-07 02:22,Night,Test Report Enquiry,Routine,Diagnostics,Pending,Staff-04,
+C048,2026-10-07 04:51,Night,Test Report Enquiry,Routine,Diagnostics,Resolved,Staff-06,16
+C049,2026-10-08 03:55,Night,Admission Enquiry,Routine,Admissions,Pending,Staff-02,
+C050,2026-10-08 00:02,Night,Test Report Enquiry,Routine,General,Resolved,Staff-06,28
+C051,2026-10-08 04:14,Night,Ambulance Request,Urgent,General,Resolved,Staff-05,27
+C052,2026-10-07 23:41,Night,Department Information,High,Diagnostics,Pending,Staff-01,
+C053,2026-10-07 22:16,Night,Ambulance Request,High,Emergency,Escalated,Staff-07,
+C054,2026-10-08 00:50,Night,Medicine Enquiry,High,General,Resolved,Staff-04,25
+C055,2026-10-08 00:33,Night,Other,Routine,Admissions,Pending,Staff-02,
+C056,2026-10-08 05:58,Night,Medicine Enquiry,Routine,General,Resolved,Staff-05,13
+C057,2026-10-09 00:18,Night,Department Information,Routine,Admissions,Resolved,Staff-03,12
+C058,2026-10-09 00:53,Night,Ambulance Request,High,General,Escalated,Staff-06,
+C059,2026-10-09 01:28,Night,Admission Enquiry,High,Admissions,Pending,Staff-02,
+C060,2026-10-09 00:42,Night,Admission Enquiry,Routine,Admissions,Resolved,Staff-05,9
+C061,2026-10-08 23:02,Night,Medicine Enquiry,Routine,General,Resolved,Staff-07,21
+C062,2026-10-08 23:44,Night,Medicine Enquiry,Routine,Pharmacy,Resolved,Staff-01,30
+C063,2026-10-09 03:06,Night,Test Report Enquiry,Routine,General,Resolved,Staff-01,32
+C064,2026-10-09 04:29,Night,Ambulance Request,High,General,In Progress,Staff-07,
+C065,2026-10-10 04:35,Night,Department Information,Routine,Admissions,Pending,Staff-08,
+C066,2026-10-09 23:15,Night,Test Report Enquiry,Routine,General,Pending,Staff-04,
+C067,2026-10-09 23:04,Night,Admission Enquiry,Routine,General,Pending,Staff-06,
+C068,2026-10-10 04:05,Night,Ambulance Request,Urgent,Emergency,Resolved,Staff-04,16
+C069,2026-10-10 00:29,Night,Medicine Enquiry,Routine,General,In Progress,Staff-01,
+C070,2026-10-10 04:48,Night,Department Information,Routine,Diagnostics,Resolved,Staff-05,30
+C071,2026-10-10 04:53,Night,Medicine Enquiry,High,General,Resolved,Staff-04,18
+C072,2026-10-09 22:21,Night,Admission Enquiry,Routine,Admissions,In Progress,Staff-08,
+C073,2026-10-11 04:39,Night,Department Information,Routine,General,Pending,Staff-02,
+C074,2026-10-11 02:08,Night,Test Report Enquiry,Routine,General,Resolved,Staff-07,17
+C075,2026-10-11 00:48,Night,Test Report Enquiry,Routine,General,Resolved,Staff-02,26
+C076,2026-10-11 01:22,Night,Medicine Enquiry,Routine,Pharmacy,Resolved,Staff-04,3
+C077,2026-10-11 02:15,Night,Ambulance Request,Urgent,General,Escalated,Staff-05,
+C078,2026-10-11 03:10,Night,Admission Enquiry,High,Admissions,In Progress,Staff-03,
+C079,2026-10-11 05:06,Night,Department Information,Routine,Admissions,Pending,Staff-07,
+C080,2026-10-11 05:12,Night,Ambulance Request,Urgent,General,Escalated,Staff-02,
+C081,2026-10-12 03:36,Night,Test Report Enquiry,Routine,General,Pending,Staff-06,
+C082,2026-10-11 22:41,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-07,
+C083,2026-10-12 05:40,Night,Other,High,General,In Progress,Staff-07,
+C084,2026-10-11 23:33,Night,Other,High,Diagnostics,In Progress,Staff-08,
+C085,2026-10-12 01:52,Night,Admission Enquiry,Routine,Admissions,Pending,Staff-02,
+C086,2026-10-11 23:28,Night,Medicine Enquiry,Routine,General,In Progress,Staff-01,
+C087,2026-10-12 01:20,Night,Medicine Enquiry,Routine,General,Pending,Staff-06,
+C088,2026-10-11 23:38,Night,Admission Enquiry,Routine,Admissions,In Progress,Staff-04,
+C089,2026-10-12 22:46,Night,Medicine Enquiry,High,General,Resolved,Staff-08,3
+C090,2026-10-12 22:14,Night,Medicine Enquiry,Routine,General,Pending,Staff-08,
+C091,2026-10-13 01:22,Night,Department Information,High,Diagnostics,Pending,Staff-06,
+C092,2026-10-13 02:17,Night,Medicine Enquiry,Routine,Pharmacy,Resolved,Staff-06,20
+C093,2026-10-13 05:44,Night,Medicine Enquiry,Routine,General,In Progress,Staff-05,
+C094,2026-10-13 05:53,Night,Medicine Enquiry,Routine,Pharmacy,Pending,Staff-05,
+C095,2026-10-12 22:34,Night,Ambulance Request,Urgent,General,Escalated,Staff-03,
+C096,2026-10-13 02:48,Night,Department Information,Routine,Diagnostics,Pending,Staff-08,
+C097,2026-10-14 01:21,Night,Medicine Enquiry,Routine,General,Pending,Staff-02,
+C098,2026-10-14 03:25,Night,Department Information,High,General,Pending,Staff-03,
+C099,2026-10-13 23:36,Night,Other,Routine,General,Resolved,Staff-07,28
+C100,2026-10-14 02:49,Night,Department Information,Routine,Diagnostics,Resolved,Staff-07,22
+C101,2026-10-13 22:47,Night,Ambulance Request,Urgent,General,Escalated,Staff-02,
+C102,2026-10-13 23:11,Night,Department Information,Routine,Admissions,Resolved,Staff-08,18
+C103,2026-10-14 00:14,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-04,
+C104,2026-10-14 05:50,Night,Test Report Enquiry,High,Diagnostics,Pending,Staff-07,
+C105,2026-10-14 22:14,Night,Admission Enquiry,Routine,Admissions,Resolved,Staff-01,12
+C106,2026-10-15 01:52,Night,Department Information,Routine,General,Resolved,Staff-08,25
+C107,2026-10-15 00:17,Night,Department Information,Routine,General,Resolved,Staff-01,26
+C108,2026-10-15 00:16,Night,Ambulance Request,Urgent,General,Escalated,Staff-01,
+C109,2026-10-15 03:11,Night,Department Information,High,Diagnostics,Resolved,Staff-03,
+C110,2026-10-15 00:52,Night,Department Information,Routine,Diagnostics,Resolved,Staff-07,24
+C111,2026-10-14 22:10,Night,Medicine Enquiry,High,General,In Progress,Staff-07,
+C112,2026-10-15 03:35,Night,Ambulance Request,Urgent,General,In Progress,Staff-06,
+C113,2026-10-15 22:49,Night,Medicine Enquiry,High,General,Resolved,Staff-07,19
+C114,2026-10-16 00:48,Night,Department Information,Routine,Emergency,Resolved,Staff-05,32
+C115,2026-10-16 00:56,Night,Admission Enquiry,Routine,Admissions,Resolved,Staff-03,3
+C116,2026-10-16 01:05,Night,Medicine Enquiry,Routine,Pharmacy,In Progress,Staff-03,
+C117,2026-10-16 01:45,Night,Medicine Enquiry,High,General,Pending,Staff-08,
+C118,2026-10-16 05:15,Night,Department Information,Routine,Emergency,Resolved,Staff-03,11
+C119,2026-10-16 03:54,Night,Medicine Enquiry,High,Pharmacy,Pending,Staff-05,
+C120,2026-10-16 02:53,Night,Department Information,High,Emergency,Resolved,Staff-08,14
