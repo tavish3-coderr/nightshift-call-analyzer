@@ -22,7 +22,7 @@ Built entirely with Python's standard library (`csv` and `datetime`) and backed 
 ## Project Structure
 
 ```text
-night-shift-hospital/
+nightshift-call-analyzer/
 ├── project.py          # Main CLI application and core analytics functions
 ├── test_project.py     # 35 unit tests covering all modules and edge cases
 ├── sample_calls.csv    # Sample dataset (120 synthetic helpline call records)
@@ -40,8 +40,8 @@ night-shift-hospital/
 
 1. Clone the repository and navigate into the project directory:
    ```bash
-   git clone https://github.com/tavish3-coderr/night-shift-hospital.git
-   cd night-shift-hospital
+   git clone https://github.com/tavish3-coderr/nightshift-call-analyzer.git
+   cd nightshift-call-analyzer
    ```
 2. Run the program:
    ```bash
